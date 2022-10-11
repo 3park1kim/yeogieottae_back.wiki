@@ -5,7 +5,7 @@ Welcome to the yeogieottae_back wiki!
 Yeogieottae의 DB 스키마와 Back-end에서 제공하는 프로토콜 정의서를 제공합니다.
 
 ## DB Schema
-- DB Schema
+- [DB Schema](https://github.com/3park1kim/yeogieottae_back/wiki/DB_Schema)
 
 ## API 목록
 
