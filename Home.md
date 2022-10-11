@@ -6,7 +6,7 @@ Yeogieottae에서 Back-end에서 제공하는 프로토콜 정의서를 제공�
 
 ## API 목록
 
-- [로그인(Oauth2 카카오 로그인)](https://github.com/3park1kim/yeogieottae_back/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8(Oauth2-%EC%B9%B4%EC%B9%B4%EC%98%A4-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+- [로그인(카카오)](https://github.com/3park1kim/yeogieottae_back/wiki/로그인(카카오))
 - 현재 위치 기준 음식점 전달
 - 검색
 - 장소 상세정보 검색
