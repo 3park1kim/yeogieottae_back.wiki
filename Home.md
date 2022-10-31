@@ -13,11 +13,11 @@ Yeogieottae의 DB 스키마와 Back-end에서 제공하는 프로토콜 정의�
 - [현재 위치 기준 데이터 조회](https://github.com/3park1kim/yeogieottae_back/wiki/현재-위치-기준-데이터-조회)
 - 검색
 - 장소 상세정보 검색
-- 그룹 관리
-   - 그룹 생성
-   - 그룹 조회
-   - 그룹 수정
-   - 그룹 삭제
-   - 그룹 초대
-   - 그룹 수락/거절
+- [그룹 관리](https://github.com/3park1kim/yeogieottae_back/wiki/그룹-관리)
+   - [그룹 생성](https://github.com/3park1kim/yeogieottae_back/wiki/%EA%B7%B8%EB%A3%B9-%EA%B4%80%EB%A6%AC#%EA%B7%B8%EB%A3%B9-%EC%83%9D%EC%84%B1)
+   - [그룹 조회](https://github.com/3park1kim/yeogieottae_back/wiki/%EA%B7%B8%EB%A3%B9-%EA%B4%80%EB%A6%AC#%EA%B7%B8%EB%A3%B9-%EC%A1%B0%ED%9A%8C)
+   - [그룹 수정](https://github.com/3park1kim/yeogieottae_back/wiki/%EA%B7%B8%EB%A3%B9-%EA%B4%80%EB%A6%AC#%EA%B7%B8%EB%A3%B9-%EC%88%98%EC%A0%95)
+   - [그룹 삭제](https://github.com/3park1kim/yeogieottae_back/wiki/%EA%B7%B8%EB%A3%B9-%EA%B4%80%EB%A6%AC#%EA%B7%B8%EB%A3%B9-%EC%82%AD%EC%A0%9C)
+   - [그룹 초대](https://github.com/3park1kim/yeogieottae_back/wiki/%EA%B7%B8%EB%A3%B9-%EA%B4%80%EB%A6%AC#%EA%B7%B8%EB%A3%B9-%EC%B4%88%EB%8C%80)
+   - [그룹 수락/거절](https://github.com/3park1kim/yeogieottae_back/wiki/%EA%B7%B8%EB%A3%B9-%EA%B4%80%EB%A6%AC#%EA%B7%B8%EB%A3%B9-%EC%88%98%EB%9D%BD%EA%B1%B0%EC%A0%88)
 - 알람 내역 리스트 전달
