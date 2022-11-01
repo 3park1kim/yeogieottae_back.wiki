@@ -9,7 +9,6 @@ Yeogieottae의 DB 스키마와 Back-end에서 제공하는 프로토콜 정의�
 
 ## API 목록
 
-- [로그인(카카오)](https://github.com/3park1kim/yeogieottae_back/wiki/로그인(카카오))
 - [현재 위치 기준 데이터 조회](https://github.com/3park1kim/yeogieottae_back/wiki/현재-위치-기준-데이터-조회)
 - 검색
 - 장소 상세정보 검색
