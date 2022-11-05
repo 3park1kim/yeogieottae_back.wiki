@@ -10,8 +10,7 @@ Yeogieottae의 DB 스키마와 Back-end에서 제공하는 프로토콜 정의�
 ## API 목록
 
 - [현재 위치 기준 데이터 조회](https://github.com/3park1kim/yeogieottae_back/wiki/현재-위치-기준-데이터-조회)
-- 검색
-- 장소 상세정보 검색
+- [북마크 관리](https://github.com/3park1kim/yeogieottae_back/wiki/%EB%B6%81%EB%A7%88%ED%81%AC-%EA%B4%80%EB%A6%AC)
 - [그룹 관리](https://github.com/3park1kim/yeogieottae_back/wiki/그룹-관리)
    - [그룹 생성](https://github.com/3park1kim/yeogieottae_back/wiki/%EA%B7%B8%EB%A3%B9-%EA%B4%80%EB%A6%AC#%EA%B7%B8%EB%A3%B9-%EC%83%9D%EC%84%B1)
    - [그룹 조회](https://github.com/3park1kim/yeogieottae_back/wiki/%EA%B7%B8%EB%A3%B9-%EA%B4%80%EB%A6%AC#%EA%B7%B8%EB%A3%B9-%EC%A1%B0%ED%9A%8C)
