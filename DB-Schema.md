@@ -2,5 +2,4 @@
 
 ## 설계
 
-![ERD](https://user-images.githubusercontent.com/104208247/200115912-bda0bd75-934d-4241-a9a4-0942877a2820.png)
-
+![ERD](https://user-images.githubusercontent.com/104208247/203050770-97e9be1c-31aa-4984-bda3-337077f7bba9.png)
